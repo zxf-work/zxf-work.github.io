@@ -10,6 +10,8 @@ main:
     authors: Jiacheng Ding, Xiaofei Zhang
     conference_short: VLDB 2026
     conference: 52nd International Conference on Very Large Data Bases (VLDB), Demonstration, 2026.
+    pdf: https://www.vldb.org/pvldb/vol19/p4834-zhang.pdf
+    code: https://github.com/graphuofm/SAGA
 
   - title: "ChronoConnect: Tracking Pathways Along Highly Dynamic Vertices in Temporal Graphs"
     authors: Jiacheng Ding, Cong Guo, Xiaofei Zhang
