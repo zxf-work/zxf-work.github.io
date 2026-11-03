@@ -8,7 +8,6 @@
 .publications .title { color: var(--heading); font-weight: 680; line-height: 1.42; }
 .publications .title a { color: inherit; }
 .publications .author, .publications .periodical { margin-top: 0.32rem; color: var(--muted); font-size: 0.82rem; line-height: 1.5; }
-.publications .periodical { display: none; }
 .publications .links { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 0.55rem; }
 .publications .links a.btn { color: var(--accent); font-size: 0.72rem; font-weight: 680; text-transform: lowercase; }
 .publications .publication-note { color: #c9483f; font-size: 0.74rem; font-style: italic; }

@@ -3,8 +3,8 @@ main:
   - title: "Hawkeye: Seeing One Layer Deeper — A Cohesion-Aware Structural Channel for Temporal Link Prediction"
     authors: Jiacheng Ding, Xiaofei Zhang
     conference_short: CIKM 2026
-    conference: To appear in the ACM International Conference on Information and Knowledge Management (CIKM), 2026.
-    notes: To appear
+    conference: Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM '26), pp. 1001–1011, 2026.
+    pdf: https://doi.org/10.1145/3799682.3841168
 
   - title: "SAGA: Synthetic Agentic Graph Architecture for Temporal Benchmark Generation"
     authors: Jiacheng Ding, Xiaofei Zhang
